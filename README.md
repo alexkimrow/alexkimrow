@@ -40,50 +40,6 @@ Building intelligent systems using Machine Learning, Computer Vision, NLP, and C
 
 ---
 
-## 🌟 Featured Projects
-
-### FGH App · Full Gospel Church of Houston
-
-Korean-first church app for mobile and web with Sermons, Worship, Bulletin, MY, and Menu tabs. The web admin dashboard supports bulletin uploads.
-
-`Expo SDK 54` · `React Native` · `TypeScript` · `Supabase` · `Next.js`
-
-[Portfolio details](https://alexkimrow.github.io/fgh) · [App Store](https://apps.apple.com/us/app/full-gospel-church-of-houston/id6774800272) · [Web app](https://fgh-web.onrender.com)
-
-### Roena Med Spa
-
-Full-stack clinic website and mobile app for clients, with booking, reminders, Stripe checkout, and an AI receptionist that answers inquiries.
-
-`React` · `TypeScript` · `Vite` · `Tailwind CSS` · `FastAPI` · `Supabase` · `Stripe` · `Expo` · `React Native`
-
-[Portfolio details](https://alexkimrow.github.io/roena-med-spa) · [Clinic website](https://roenamedspa.com)
-
-### 한줄사주 / Sangdam Saju
-
-AI Q&A web app that gives short answers about Korean saju (사주팔자), with Google and Kakao sign-in and Stripe test-mode question packs.
-
-`Next.js` · `pnpm monorepo` · `Auth.js` · `OpenAI` · `DynamoDB` · `Stripe`
-
-[Portfolio details](https://alexkimrow.github.io/hanjulsaju) · [Web app](https://hanjulsaju.vercel.app)
-
-### Songmoim
-
-Mobile-first app for church worship teams to search songs, track keys and tempos, and collaborate on setlists (Conti).
-
-`React Native` · `Expo` · `TypeScript` · `NativeWind` · `Supabase (PostgreSQL)` · `Supabase Auth` · `Expo Router`
-
-[Portfolio details](https://alexkimrow.github.io/songmoim)
-
-### PocketWallet
-
-Mobile-first spending wallets with rolling monthly balances, optional Firestore sync, and bank transaction imports through Plaid.
-
-`Vite` · `Firestore` · `FastAPI` · `PostgreSQL` · `Plaid`
-
-[Portfolio details](https://alexkimrow.github.io/pocketwallet)
-
----
-
 ## ⚒️ Languages, Frameworks & Tools
 
 <div align="center">
